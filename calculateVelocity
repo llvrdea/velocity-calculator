@@ -1,0 +1,26 @@
+// This java code is written by lysfvie on 29/11/2025
+  import java.util.Scanner;
+  public class calculateVelocity
+{
+    public static void main (String[]args)
+ {
+      Scanner input = new Scanner (System.in);
+      System.out.print ("Hello warrior! Would you like to know the velocity of your car?");
+      System.out.println ("Enter your distance(km): ");
+    double distance = input.nextDouble();
+      System.out.print ("Now enter your time taken(hour): ");
+    double time = input.nextDouble();
+    double velocity = distance / time;
+       System.out.println ("The velocity of your car is " + velocity + " km/j");
+
+     if (velocity > 110)
+      {
+      System.out.print ("Speed Over Limit");
+      }
+      else
+       {
+       System.out.print ("Speed Within Limit");
+       }
+//
+  }
+}
