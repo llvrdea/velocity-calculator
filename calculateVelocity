@@ -5,8 +5,8 @@
     public static void main (String[]args)
  {
       Scanner input = new Scanner (System.in);
-      System.out.print ("Hello warrior! Would you like to know the velocity of your car?");
-      System.out.println ("Enter your distance(km): ");
+      System.out.println ("Hello warrior! Would you like to know the velocity of your car?");
+      System.out.print ("Enter your distance(km): ");
     double distance = input.nextDouble();
       System.out.print ("Now enter your time taken(hour): ");
     double time = input.nextDouble();
